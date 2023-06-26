@@ -22,4 +22,4 @@ Dieser Text würde aber nciht konvertiert werden:
 ```
 
 ## Geplante Änderungen
-Es ist geplant die mehreilige Eingabe irgendwie möglich zu machen-
+Es ist geplant die mehreilige Eingabe irgendwie möglich zu machen.

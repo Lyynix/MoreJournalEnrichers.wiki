@@ -1,6 +1,6 @@
 en | [de]()
 
-- [Main](./Home.md)
+- [Welcome](./Home.md)
 - [How to get IDs](./howToGetIDs.md)
 - **Enrichers**
   - [@SceneMenu](./Enrichers/SceneMenu.md)

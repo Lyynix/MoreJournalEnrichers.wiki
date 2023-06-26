@@ -1,12 +1,12 @@
-# Table of Contents
+# Inhaltsverzeichnis
 ## Enricher
 ``@ToC``
 ``@ToC[journalID]``
 
-## Usage
-Using the ``@ToC`` adds the journal pages as a table of contents with linked headers. The Level of the journal page is translated into size and indentation of the table of contents links.
+## Verwendung
+Das Schreiben von ``@ToC``(Table of Contents) in eine Journalseite fügt ein verlinktes Inhaltsverzeichnis der Seiten im Journal ein. Die Ebene der Journalseite wird zu Größe und Einrückung des Links übersetzt, sodass eine Hierarchie entsteht
 
-``@Toc[journalID]`` essentially does the same, but references another journals pages.
+``@Toc[journalID]`` macht prinzipiell dasselbe, referenziert aber die Seiten eines zweiten Journals.
 
-## Planned Changes
-I have plans to include the page-internal Headers into the tablo of contents aswell
+## Geplante Änderungen
+Geplant ist, die seiteninternen Überschriften ebenfalls im Inhaltsverzeichnis wiederzugeben.

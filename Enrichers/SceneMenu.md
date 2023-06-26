@@ -5,7 +5,7 @@
 ## Usage
 You can use the SceneMenu enricher to insert a list of scenes into you journal. There will be buttons on the right of the list for each scene, where you can view, activate, edit the scene and toggle whether the scene is visible in the navigation bar.
 
-![Example image of the scene menu](../assets/SceneMenuEN.jpg)
+![Example image of the scene menu](https://github.com/Lyynix/MoreJournalEnrichers/assets/12870445/e84823ef-033b-4dc8-bd7c-4ef7d64472e2)
 
 There can be as many scenes as you wish, however for now the enricher does not recognize multiline as a valid input.
 As an example, this text would be converted into a menu with 3 entries:

@@ -1,1 +1,1 @@
-Welcome to the MoreJournalEnrichers wiki!
+Welcome to the German MoreJournalEnrichers wiki!

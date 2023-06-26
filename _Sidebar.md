@@ -1,7 +1,8 @@
-en | [de](./DE/Home.md)
+en | [de](DE_Home)
 
-- [Welcome](./Home.md)
-- [How to get IDs](./howToGetIDs.md)
-- **Enrichers**
-  - [@SceneMenu](./Enrichers/SceneMenu.md)
-  - [@ToC](./Enrichers/ToC.md)
+- [Welcome](Home)
+- [How to get IDs](howToGetIDs)
+
+**Enrichers**
+- [@SceneMenu](SceneMenu)
+- [@ToC](ToC)

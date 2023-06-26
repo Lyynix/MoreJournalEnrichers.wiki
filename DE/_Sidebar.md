@@ -1,4 +1,4 @@
-en | [de](DE_Home)
+[en](Home) | de
 
 - [Willkommen](DE_Home)
 - [Woher bekomme ich die IDs](DE_howToGetIDs)

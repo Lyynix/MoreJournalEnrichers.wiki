@@ -1,4 +1,4 @@
-# What is More Jouranl Enrichers?
+# What is More Journal Enrichers?
 More Journal Enrichers extends the Foundry internal Journal Enricher functionality with some useful automations.
 
 ### What is a Journal Enricher?

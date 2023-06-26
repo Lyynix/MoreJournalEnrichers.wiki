@@ -11,8 +11,8 @@ More Journal Enrichers adds a bunch of further automations, which you can use wh
 ## What can i find in this wiki?
 In this wiki you can find a complete list of all journal Enrichers that got added by the module. In the corresponding wiki page you can also find explanations on how to use the Journal Enricher and what its possible limits are.
 
-- `@SceneMenu[szenenID1 szenenID2 ...]` [Wikieintrag](DE_Enricher_SceneMenu):\
+- `@SceneMenu[szenenID1 szenenID2 ...]` [wiki page](Enricher_SceneMenu):\
   This Journal Enricher adds a list of scenes and a set of buttons for each scene, like view and activate the scene.
-- `@ToC` und `@ToC[journalID]` [Wikieintrag](DE_Enricher_ToC):\
+- `@ToC` und `@ToC[journalID]` [wiki page](Enricher_ToC):\
   This Journal Enricher adds an interactive table of contents to the journal page.
 

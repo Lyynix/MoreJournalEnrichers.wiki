@@ -4,5 +4,5 @@
 - [Woher bekomme ich die IDs](DE_howToGetIDs)
 
 **Enrichers**
-- [@SceneMenu](DE_SceneMenu)
-- [@ToC](DE_ToC)
+- [@SceneMenu](DE_Enricher_SceneMenu)
+- [@ToC](DE_Enricher_ToC)

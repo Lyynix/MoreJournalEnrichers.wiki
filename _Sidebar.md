@@ -4,5 +4,5 @@ en | [de](DE_Home)
 - [How to get IDs](howToGetIDs)
 
 **Enrichers**
-- [@SceneMenu](SceneMenu)
-- [@ToC](ToC)
+- [@SceneMenu](Enricher_SceneMenu)
+- [@ToC](Enricher_ToC)

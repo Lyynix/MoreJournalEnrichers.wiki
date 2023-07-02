@@ -9,4 +9,4 @@ en | [de](DE_Home)
 - [@ToC](Enricher_ToC)
 
 ### System dependant enrichers
-- [@Character](Enricher_Character)
+- [@Character](Enricher_Character) [dnd5e]

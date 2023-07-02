@@ -9,10 +9,16 @@ You might have used that when dragging Items/Actors/Scenes/... into a journal pa
 More Journal Enrichers adds a bunch of further automations, which you can use while planning a session or writing your adventure.
 
 ## What can i find in this wiki?
-In this wiki you can find a complete list of all journal Enrichers that got added by the module. In the corresponding wiki page you can also find explanations on how to use the Journal Enricher and what its possible limits are.
+In this wiki you can find a complete list of all Journal Enrichers that got added by the module. In the corresponding wiki page you can also find explanations on how to use the Journal Enricher and what its possible limits are.
 
 - `@SceneMenu[szenenID1 szenenID2 ...]` [wiki page](Enricher_SceneMenu):\
   This Journal Enricher adds a list of scenes and a set of buttons for each scene, like view and activate the scene.
 - `@ToC` und `@ToC[journalID]` [wiki page](Enricher_ToC):\
   This Journal Enricher adds an interactive table of contents to the journal page.
+
+There are also some System specific Journal Enrichers, that only work in the game system they are made for (and will automatically deactivate when in another system)
+
+- `@Character[actorID]` [wiki page](Enricher_Character):\
+  System: `dnd5e`\
+  This Journal Enricher creates a summed up version of an actor.
 

@@ -19,3 +19,8 @@ Hier im Wiki findest du eine Auflistung aller hinzugefügten Journal Enricher un
 - `@ToC` und `@ToC[journalID]` [Wikieintrag](DE_Enricher_ToC):\
   Dieser Journal Enricher fügt ein interaktives Inhaltsverzeichnis in die Journalseite ein.
 
+Es gibt außerdem noch einige Journal Enricher, die nur in bestimmten Spielsystemen funktionieren. Diese werden automatisch deaktiviert wenn ein anderes System ausgewählt ist.
+
+- `@Character[acteurID]` [Wikieintrag](DE_Enricher_Character):\
+  System: `dnd5e`\
+  Dieser Journal Enricher erstellt eine zusammengefasste Version des Charakterbogens.

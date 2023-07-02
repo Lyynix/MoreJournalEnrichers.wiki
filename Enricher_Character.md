@@ -1,4 +1,4 @@
-# Inhaltsverzeichnis
+# Character
 ## Enricher
 ``@Character[actorID]``
 

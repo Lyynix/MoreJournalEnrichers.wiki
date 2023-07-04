@@ -11,12 +11,14 @@ More Journal Enrichers adds a bunch of further automations, which you can use wh
 ## What can i find in this wiki?
 In this wiki you can find a complete list of all Journal Enrichers that got added by the module. In the corresponding wiki page you can also find explanations on how to use the Journal Enricher and what its possible limits are.
 
+- `@ToC` und `@ToC[journalID]` [wiki page](Enricher_ToC):\
+  This Journal Enricher adds an interactive table of contents to the journal page.
 - `@SceneMenu[sceneID1 sceneID2 ...]` [wiki page](Enricher_SceneMenu):\
   This Journal Enricher adds a list of scenes and a set of buttons for each scene, like view and activate the scene.
 - `@InlineScene[sceneID]{alias}` [wiki page](Enricher_InlineScene):\
   This Journal Enricher inserts an inline scene reference, with the interactions from `@SceneMenu`.
-- `@ToC` und `@ToC[journalID]` [wiki page](Enricher_ToC):\
-  This Journal Enricher adds an interactive table of contents to the journal page.
+- `@Playlist[playlistID]{alias}` [wiki page](Enricher_Playlist):\
+  This Journal Enricher inserts an inline playlist controller.
 
 There are also some System specific Journal Enrichers, that only work in the game system they are made for (and will automatically deactivate when in another system)
 

@@ -5,9 +5,10 @@ en | [de](DE_Home)
 - [How to get IDs](howToGetIDs)
 
 ## Enrichers
+- [@ToC](Enricher_ToC)
 - [@SceneMenu](Enricher_SceneMenu)
 - [@InlineScene](Enricher_InlineScene)
-- [@ToC](Enricher_ToC)
+- [@Playlist](Enricher_Playlist)
 
 ### System dependant enrichers
 - [@Character](Enricher_Character) [dnd5e]

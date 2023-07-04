@@ -14,12 +14,14 @@ More Journal Enrichers bietet eine Reihe von weiteren Enrichern, die du bei der 
 ## Was finde ich hier im Wiki?
 Hier im Wiki findest du eine Auflistung aller hinzugefügten Journal Enricher und jeweils eine Anleitung zur Verwendung.
 
+- `@ToC` und `@ToC[journalID]` [Wikieintrag](DE_Enricher_ToC):\
+  Dieser Journal Enricher fügt ein interaktives Inhaltsverzeichnis in die Journalseite ein.
 - `@SceneMenu[szenenID1 szenenID2 ...]` [Wikieintrag](DE_Enricher_SceneMenu):\
   Dieser Journal Enricher fügt eine Szenenliste ins Journal ein, zusammen mit dazugehörigen Funktionen
 - `@InlineScene[sceneID]{alias}` [Wikieintrag](DE_Enricher_InlineScene):\
-  Dieser Journal Enricher fügt eine Referenz zu einer Szene in die Zeile ein, zusammen mit den Funktionen von `@SceneMenu`
-- `@ToC` und `@ToC[journalID]` [Wikieintrag](DE_Enricher_ToC):\
-  Dieser Journal Enricher fügt ein interaktives Inhaltsverzeichnis in die Journalseite ein.
+  Dieser Journal Enricher fügt eine Referenz zu einer Szene in die Zeile ein, zusammen mit den Funktionen von `@SceneMenu`.
+- `@Playlist[playlistID]{alias}` [Wikieintrag](DE_Enricher_Playlist):\
+  Dieser Journal Enricher fügt einen Kontroller für eine Playlist in eine Zeile ein.
 
 Es gibt außerdem noch einige Journal Enricher, die nur in bestimmten Spielsystemen funktionieren. Diese werden automatisch deaktiviert wenn ein anderes System ausgewählt ist.
 

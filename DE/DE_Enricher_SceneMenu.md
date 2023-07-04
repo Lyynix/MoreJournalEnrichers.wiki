@@ -12,7 +12,7 @@ Zum Beispiel würde dieser Text zu einem Szenenmenü konvertiert werden:
 ```
 @SceneMenu[uEthTdrN7AYjIcvx kreNpzlbgvHR5MDJ YSaTsSZr58Nd75UE]
 ```
-Dieser Text würde aber nciht konvertiert werden:
+Dieser Text würde aber nicht konvertiert werden:
 ```
 @SceneMenu[
     uEthTdrN7AYjIcvx 
@@ -22,4 +22,4 @@ Dieser Text würde aber nciht konvertiert werden:
 ```
 
 ## Geplante Änderungen
-Es ist geplant die mehreilige Eingabe irgendwie möglich zu machen.
+Es ist geplant die mehrzeilige Eingabe irgendwie möglich zu machen.

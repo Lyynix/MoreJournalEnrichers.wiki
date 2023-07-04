@@ -8,6 +8,7 @@
 - [@ToC](DE_Enricher_ToC)
 - [@SceneMenu](DE_Enricher_SceneMenu)
 - [@InlineScene](DE_Enricher_InlineScene)
+- [@PlaylistMenu](DE_Enricher_PlaylistMenu)
 - [@Playlist](DE_Enricher_Playlist)
 
 ### Systemabhängige Enricher

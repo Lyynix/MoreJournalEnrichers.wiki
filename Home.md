@@ -17,6 +17,8 @@ In this wiki you can find a complete list of all Journal Enrichers that got adde
   This Journal Enricher adds a list of scenes and a set of buttons for each scene, like view and activate the scene.
 - `@InlineScene[sceneID]{alias}` [wiki page](Enricher_InlineScene):\
   This Journal Enricher inserts an inline scene reference, with the interactions from `@SceneMenu`.
+- `@PlaylistMenu[playlistID1 playlistID2 ...]` [wiki page](Enricher_PlaylistMenu):\
+  This Journal Enricher adds a list of playlists and a set of buttons for each playlist, like play and skip.
 - `@Playlist[playlistID]{alias}` [wiki page](Enricher_Playlist):\
   This Journal Enricher inserts an inline playlist controller.
 

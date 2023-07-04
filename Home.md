@@ -25,6 +25,6 @@ In this wiki you can find a complete list of all Journal Enrichers that got adde
 There are also some System specific Journal Enrichers, that only work in the game system they are made for (and will automatically deactivate when in another system)
 
 - `@Character[actorID]` [wiki page](Enricher_Character):\
-  System: `dnd5e`\
+  Systems: `dnd5e`, `pf2e`\
   This Journal Enricher creates a summed up version of an actor.
 

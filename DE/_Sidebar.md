@@ -12,4 +12,4 @@
 - [@Playlist](DE_Enricher_Playlist)
 
 ### Systemabhängige Enricher
-- [@Character](DE_Enricher_Character) [dnd5e]
+- [@Character](DE_Enricher_Character) [`dnd5e`, `pf2e`]

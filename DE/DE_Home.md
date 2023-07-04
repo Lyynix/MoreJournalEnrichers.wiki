@@ -28,5 +28,5 @@ Hier im Wiki findest du eine Auflistung aller hinzugefügten Journal Enricher un
 Es gibt außerdem noch einige Journal Enricher, die nur in bestimmten Spielsystemen funktionieren. Diese werden automatisch deaktiviert wenn ein anderes System ausgewählt ist.
 
 - `@Character[acteurID]` [Wikieintrag](DE_Enricher_Character):\
-  System: `dnd5e`\
+  System: `dnd5e`, `pf2e`\
   Dieser Journal Enricher erstellt eine zusammengefasste Version des Charakterbogens.

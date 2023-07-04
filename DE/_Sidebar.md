@@ -6,6 +6,7 @@
 
 ## Enricher
 - [@SceneMenu](DE_Enricher_SceneMenu)
+- [@InlineScene](DE_Enricher_InlineScene)
 - [@ToC](DE_Enricher_ToC)
 
 ### Systemabhängige Enricher

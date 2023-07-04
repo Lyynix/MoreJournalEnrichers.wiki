@@ -16,7 +16,7 @@ Hier im Wiki findest du eine Auflistung aller hinzugefügten Journal Enricher un
 
 - `@SceneMenu[szenenID1 szenenID2 ...]` [Wikieintrag](DE_Enricher_SceneMenu):\
   Dieser Journal Enricher fügt eine Szenenliste ins Journal ein, zusammen mit dazugehörigen Funktionen
-- `@InlineScene[sceneID]{alias}` [wiki page](DE_Enricher_InlineScene):\
+- `@InlineScene[sceneID]{alias}` [Wikieintrag](DE_Enricher_InlineScene):\
   Dieser Journal Enricher fügt eine Referenz zu einer Szene in die Zeile ein, zusammen mit den Funktionen von `@SceneMenu`
 - `@ToC` und `@ToC[journalID]` [Wikieintrag](DE_Enricher_ToC):\
   Dieser Journal Enricher fügt ein interaktives Inhaltsverzeichnis in die Journalseite ein.

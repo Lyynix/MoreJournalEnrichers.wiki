@@ -6,6 +6,6 @@
 ## Usage
 You can use the `@Playlist` enricher to insert an inline controller for a playlist into you journal. 
 
-![Reference image](https://github.com/Lyynix/MoreJournalEnrichers/assets/12870445/a5eff1c2-1536-4f35-adb6-7ce05803f2e0)
+![Reference image](https://github.com/Lyynix/MoreJournalEnrichers/assets/12870445/60392087-5f1b-4821-8ad3-2af7166ae88c)
 
 If you add `{alias}` with an alternative name for your playlist, that name will overwrite the text inside the insertion.

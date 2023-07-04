@@ -6,6 +6,7 @@ en | [de](DE_Home)
 
 ## Enrichers
 - [@SceneMenu](Enricher_SceneMenu)
+- [@InlineScene](Enricher_InlineScene)
 - [@ToC](Enricher_ToC)
 
 ### System dependant enrichers

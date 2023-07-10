@@ -10,6 +10,7 @@ en | [de](DE_Home)
 - [@InlineScene](Enricher_InlineScene)
 - [@PlaylistMenu](Enricher_PlaylistMenu)
 - [@Playlist](Enricher_Playlist)
+- [@Chat](Enricher_Chat)
 - [@Whisper](Enricher_Whisper)
 
 ### System dependant enrichers

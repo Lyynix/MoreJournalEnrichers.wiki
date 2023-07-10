@@ -21,6 +21,8 @@ In this wiki you can find a complete list of all Journal Enrichers that got adde
   This Journal Enricher adds a list of playlists and a set of buttons for each playlist, like play and skip.
 - `@Playlist[playlistID]{alias}` [wiki page](Enricher_Playlist):\
   This Journal Enricher inserts an inline playlist controller.
+- `@Chat{text}` [wiki page](Enricher_Whisper):\
+  This Journal Enricher inserts text, that can be posted in chat to all other players.
 - `@Whisper{text}` [wiki page](Enricher_Whisper):\
   This Journal Enricher inserts text, that can be whispered to another player.
 

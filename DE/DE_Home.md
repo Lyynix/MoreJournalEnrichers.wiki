@@ -24,6 +24,8 @@ Hier im Wiki findest du eine Auflistung aller hinzugefügten Journal Enricher un
   Dieser Journal Enricher fügt eine Liste an Playlists ins Journal ein, zusammen mit dazugehörigen Funktionen.
 - `@Playlist[playlistID]{alias}` [Wikieintrag](DE_Enricher_Playlist):\
   Dieser Journal Enricher fügt eine Steuerung für eine Playlist in eine Zeile ein.
+- `@Chat{text}` [wiki page](Enricher_Whisper):\
+  Dieser Journal Enricher fügt einen Text ein, den man per click im Chat an alle anderen Spieler senden kann.
 - `@Whisper{text}` [wiki page](Enricher_Whisper):\
   Dieser Journal Enricher fügt einen Text ein, den man per click an einen anderen Spieler flüstern kann.
 

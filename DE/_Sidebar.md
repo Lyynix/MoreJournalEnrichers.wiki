@@ -10,6 +10,7 @@
 - [@InlineScene](DE_Enricher_InlineScene)
 - [@PlaylistMenu](DE_Enricher_PlaylistMenu)
 - [@Playlist](DE_Enricher_Playlist)
+- [@Whisper](Enricher_Whisper)
 
 ### Systemabhängige Enricher
 - [@Character](DE_Enricher_Character) [`dnd5e`, `pf2e`]

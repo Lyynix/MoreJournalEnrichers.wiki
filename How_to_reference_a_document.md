@@ -13,7 +13,7 @@ Now you can paste the ID by using Ctrl+V.
 ## UUID
 Another way to reference a document is by its UUID. The UUID is a combination of what a document is and the documents ID. For example, a scenes UUID might be `Scene.sceneID` with the sceneID being the same ID that you can copy to clipboard [earlier](#id)
 
-An easy way to access the UUID is, by dragging an element into you texteditor and dropping it there. Foundry then generats the `@UUID` enricher like this: `@UUID[uuid]{name of the document}`
+An easy way to access the UUID is, by dragging an element into you texteditor and dropping it there. Foundry then generates the `@UUID` enricher like this: `@UUID[uuid]{name of the document}`
 
 In this case you just need to exchange the `@UUID` with the enricher you want to use.
 

@@ -5,7 +5,7 @@ If you take a look at the "Compendium Packs" tab on the right sidebar in your Fo
 
 If there are multiple packs that have the same name (this can happen since the name isn't unique) you need to add the module/system ID of the compendium pack.
 
-This ID can be found in the same tab of the right sidebar. Each pack has its module/system ID wirtten in the lower left of the element.
+This ID can be found in the same tab of the right sidebar. Each pack has its module/system ID written in the lower left of the element.
 
 As an example, if you want to reference the Monster pack from the dnd5e system, you would have to write `@CompendiumInline[Monsters (SRD)]` to reference it. If there are multiple packs called "Monsters (SRD)" in your world, the enricher would need the addition of the system id: `@CompendiumInline[Monsters (SRD)](dnd5e)`
 

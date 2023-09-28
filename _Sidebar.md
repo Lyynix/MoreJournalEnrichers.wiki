@@ -2,16 +2,26 @@ en | [de](DE_Home)
 
 ## Overview
 - [Welcome](Home)
-- [How to get IDs](howToGetIDs)
+- [How to reference a document](How_to_reference_a_document)
 
 ## Enrichers
-- [@ToC](Enricher_ToC)
-- [@SceneMenu](Enricher_SceneMenu)
-- [@InlineScene](Enricher_InlineScene)
-- [@PlaylistMenu](Enricher_PlaylistMenu)
-- [@Playlist](Enricher_Playlist)
-- [@Chat](Enricher_Chat)
-- [@Whisper](Enricher_Whisper)
-
-### System dependant enrichers
-- [@Character](Enricher_Character) [`dnd5e`, `pf2e`]
+- [Journals](Enricher_Journal)
+  - `@ToC` - [wiki page](Enricher_Journal#toc)
+  - `@OrderedToC` - [wiki page](Enricher_Journal#ordered-toc)
+- [Scenes](Enricher_Scenes)
+  - `@SceneMenu` - [wiki page](Enricher_Scenes#scene-menu)
+  - `@SceneFull` - [wiki page](Enricher_Scenes#full-scene)
+  - `@SceneInline` - [wiki page](Enricher_Scenes#inline-scene)
+- [RollTable](Enricher_RollTable)
+  - `@RollTableMenu` - [wiki page](Enricher_RollTable#rolltable-menu)
+  - `@RollTableFull` - [wiki page](Enricher_RollTable#full-rolltable)
+  - `@RollTableInline` - [wiki page](Enricher_RollTable#inline-rolltable)
+- [Compendium Packs](Enricher_Compendium)
+  - `@CompendiumFull` - [wiki page](Enricher_Compendium#full-compendium)
+  - `@CompendiumInline` - [wiki page](Enricher_Compendium#inline-compendium)
+- [Playlists](Enricher_Playlist)
+  - `@PlaylistMenu` - [wiki page](Enricher_Playlist#playlist-menu)
+  - `@PlaylistInline` - [wiki page](Enricher_Playlist#inline-playlist)
+- [Chat](Enricher_Chat)
+  - `@ChatPost` - [wiki page](Enricher_Chat#post-chat)
+  - `@ChatWhisper` - [wiki page](Enricher_Chat#whisper)

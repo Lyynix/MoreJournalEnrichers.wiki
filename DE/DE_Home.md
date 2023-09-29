@@ -1,36 +1,34 @@
-# Was mach More Journal Enrichers?
-More Journal Enrichers erweitert die Foundry-interne Journal-Enricher-Funktion um einige nützliche Erweiterungen.
+# Was ist More Journal Enrichers?
+More Journal Enrichers erweitert die interne Journal Enricher Funktion durch weitere Automatisierungen.
 
 ### Was ist ein Journal Enricher?
-FoundryVTT bietet die Möglichkeit im Journal automatisiert Änderungen vorzunehmen. Foundry selbst bietet die Verlinkung von Elementen an. Diese werden automatisch angelegt, wenn man ein Element mit Drag-and-Drop in ein Journal zieht. Eingefügt wird dann zum Beispiel ``@UUID[Scene.uEthTdrT7ADjIcvx]``.
+FoundryVTT bietet von Haus aus die Möglichkeit automatische Änderungen an Journaleinträgen vorzunehmen. Foundry verwendet diese Funktion um Resourcen in deiner Welt zu verlinken.
 
-Wenn du das [DSA5 System](https://github.com/Plushtoast/dsa5-foundryVTT) verwendest kennst du vielleicht noch weitere Journal Enricher, die dort eingebaut wurden:
-- ``@Rq[Sinnesschärfe 0]``, um eine Probe anzufordern
-- ``@PostChat[Hallo Welt]``, um einen Text zu erstellen, der per Klick im Chat gepostet wird
-- ``@Info[uEthTdrT7ADjIcvx]``, zum visualisieren von Informations items
+Vielleicht hast du die Funktion auch bereits verwendet, indem du Items/Akteure/Szene/... in eine Journalseite gezogen hast. Foundry fügt dann den `@UUID[Scene.uEthTdrT7ADjIcvx]` Journal Enricher hinzu, welcher auf der Journalseite als klickbare Box gerendert wird.
 
-More Journal Enrichers bietet eine Reihe von weiteren Enrichern, die du bei der Planung deiner Sessions oder beim Schreiben von Abenteuern verwenden kannst.
+More Journal Enrichers erweitert diese Funktion um weitere Automatisierungen, welche du verwenden kannst um deine Session vorzubereiten und dein Abenteuer zu schreiben.
 
-## Was finde ich hier im Wiki?
-Hier im Wiki findest du eine Auflistung aller hinzugefügten Journal Enricher und jeweils eine Anleitung zur Verwendung.
+## Was kann ich in diesem Wiki finden?
+In diesem Wiki findest du eine komplette Liste aller Journal Enrichers, die durch das Modul hinzugefügt werden. In den dazugehörigen Wikieinträgen kannst du außerdem Erklärungen zu den Journal Enrichern finden
 
-- `@ToC` und `@ToC[journalID]` [Wikieintrag](DE_Enricher_ToC):\
-  Dieser Journal Enricher fügt ein interaktives Inhaltsverzeichnis in die Journalseite ein.
-- `@SceneMenu[szenenID1 szenenID2 ...]` [Wikieintrag](DE_Enricher_SceneMenu):\
-  Dieser Journal Enricher fügt eine Szenenliste ins Journal ein, zusammen mit dazugehörigen Funktionen.
-- `@InlineScene[sceneID]{alias}` [Wikieintrag](DE_Enricher_InlineScene):\
-  Dieser Journal Enricher fügt eine Referenz zu einer Szene in die Zeile ein, zusammen mit den Funktionen von `@SceneMenu`.
-- `@PlaylistMenu[playlistID1 playlistID2 ...]` [Wikieintrag](DE_Enricher_PlaylistMenu):\
-  Dieser Journal Enricher fügt eine Liste an Playlists ins Journal ein, zusammen mit dazugehörigen Funktionen.
-- `@Playlist[playlistID]{alias}` [Wikieintrag](DE_Enricher_Playlist):\
-  Dieser Journal Enricher fügt eine Steuerung für eine Playlist in eine Zeile ein.
-- `@Chat{text}` [wiki page](Enricher_Whisper):\
-  Dieser Journal Enricher fügt einen Text ein, den man per click im Chat an alle anderen Spieler senden kann.
-- `@Whisper{text}` [wiki page](Enricher_Whisper):\
-  Dieser Journal Enricher fügt einen Text ein, den man per click an einen anderen Spieler flüstern kann.
+- [Journals](DE_Enricher_Journal)
+  - `@ToC` - [wiki page](DE_Enricher_Journal#toc) - Inhaltsverzeichnis
+  - `@OrderedToC` - [wiki page](DE_Enricher_Journal#ordered-toc) - Nummeriertes Inhaltsverzeichnis
+- [Scenes](DE_Enricher_Scenes)
+  - `@SceneMenu` - [wiki page](DE_Enricher_Scenes#scene-menu) - Liste an Szenen
+  - `@SceneFull` - [wiki page](DE_Enricher_Scenes#full-scene) - Einzelne Szene mit angezeigtem Bild
+  - `@SceneInline` - [wiki page](DE_Enricher_Scenes#inline-scene) - Einzelne Szene zum verwenden im Fließtext
+- [RollTable](DE_Enricher_RollTable)
+  - `@RollTableMenu` - [wiki page](DE_Enricher_RollTable#rolltable-menu) - Liste an Würfeltabellen
+  - `@RollTableFull` - [wiki page](DE_Enricher_RollTable#full-rolltable) - Ausführliche Ansicht einer Würfeltabelle
+  - `@RollTableInline` - [wiki page](DE_Enricher_RollTable#inline-rolltable) - Einzelne Würfeltabelle zum verwenden im Fließtext
+- [Compendium Packs](DE_Enricher_Compendium)
+  - `@CompendiumFull` - [wiki page](DE_Enricher_Compendium#full-compendium) - Ausführliche Ansicht eines Kompendiums
+  - `@CompendiumInline` - [wiki page](DE_Enricher_Compendium#inline-compendium) - Einzelnes Kompendium zum verwenden im Fließtext
+- [Playlists](DE_Enricher_Playlist)
+  - `@PlaylistMenu` - [wiki page](DE_Enricher_Playlist#playlist-menu) - Liste an Playlists
+  - `@PlaylistInline` - [wiki page](DE_Enricher_Playlist#inline-playlist) - Einzelne Playlist zum verwenden im Fließtext
+- [Chat](DE_Enricher_Chat)
+  - `@ChatPost` - [wiki page](DE_Enricher_Chat#post-chat) - Text zum posten im Chat
+  - `@ChatWhisper` - [wiki page](DE_Enricher_Chat#whisper) - Text zum flüstern im Chat
 
-Es gibt außerdem noch einige Journal Enricher, die nur in bestimmten Spielsystemen funktionieren. Diese werden automatisch deaktiviert wenn ein anderes System ausgewählt ist.
-
-- `@Character[acteurID]` [Wikieintrag](DE_Enricher_Character):\
-  System: `dnd5e`, `pf2e`\
-  Dieser Journal Enricher erstellt eine zusammengefasste Version des Charakterbogens.

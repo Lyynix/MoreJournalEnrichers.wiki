@@ -1,11 +1,32 @@
 # Playlist
-## Enricher
-`@Playlist[playlistID]{alias}`
-`@Playlist[playlistID]`
+## Playlist Menu
+### Enricher
+`@PlaylistMenu[playlistID1; playlistID2; ...]`
+`@PlaylistMenu[playlistID1; playlistID2; ...]{alias}`
 
-## Usage
-Der Journal Enricher `@Playlist` kann verwendet werden, um eine Playlist aus dem Journal heraus zu steuern.
+### Verwendung
+Der `@PlaylistMenu` Journal Enricher fügt eine Liste an RollTable Einträgen in das Journal ein. Es werden Buttons zum Würfeln und Bearbeiten der Würfeltabellen eingefügt.
 
-![Beispielhafte Einbindung](https://github.com/Lyynix/MoreJournalEnrichers/assets/12870445/11e22090-8ac3-45e4-abd4-1db860ea9104)
+Es können unbegrenzt viele Würfeltabellen eingefügt werden. Erstmal muss der Befehl aber ohne Zeilenumbrüche geschrieben werden, weil Foundry einen mehrzeiligen Befehl nicht als validen Input erkennt. Automatische Zeilenumbrüche funktionieren.
 
-Wenn die Option `{alias}` angegeben wird, wird statt dem Playlistennamen der Alias verwendet.
+Beispielsweise würde dieser Text als Enricher erkannt werden und zu einer Liste mit 3 Einträgen umgewandelt werden.
+```
+@PlaylistMenu[Name einer Playlist; kreNpzlbgvHR5MDJ; Playlist.YSaTsSZr58Nd75UE]
+```
+Dieser Text würde allerdings **nicht** umgewandelt werden:
+```
+@PlaylistMenu[
+    Name einer Playlist; 
+    kreNpzlbgvHR5MDJ; 
+    Playlist.YSaTsSZr58Nd75UE
+]
+```
+## Inline Playlist
+### Enricher
+`@PlaylistInline[playlistID]`\
+`@PlaylistInline[playlistID]{alias}`
+
+### Verwendung
+Der `@PlaylistInline` Journal Enricher fügt eine Inline-Verlinkung zu einem Journal ein
+
+Wenn du einen `{alias}` an den Enricher anhängst, wird der Name in der Verlinkung durch das Alias ersetzt.

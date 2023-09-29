@@ -1,17 +1,27 @@
 [en](Home) | de
 
-## Überblick
+## Overview
 - [Willkommen](DE_Home)
-- [Woher bekomme ich die IDs](DE_howToGetIDs)
+- [Wie verlinke ich ein Dokument?](DE_How_to_reference_a_document)
 
-## Enricher
-- [@ToC](DE_Enricher_ToC)
-- [@SceneMenu](DE_Enricher_SceneMenu)
-- [@InlineScene](DE_Enricher_InlineScene)
-- [@PlaylistMenu](DE_Enricher_PlaylistMenu)
-- [@Playlist](DE_Enricher_Playlist)
-- [@Chat](DE_Enricher_Chat)
-- [@Whisper](DE_Enricher_Whisper)
-
-### Systemabhängige Enricher
-- [@Character](DE_Enricher_Character) [`dnd5e`, `pf2e`]
+## Enrichers
+- [Journals](DE_Enricher_Journal)
+  - `@ToC` - [wiki page](DE_Enricher_Journal#toc)
+  - `@OrderedToC` - [wiki page](DE_Enricher_Journal#ordered-toc)
+- [Scenes](DE_Enricher_Scenes)
+  - `@SceneMenu` - [wiki page](DE_Enricher_Scenes#scene-menu)
+  - `@SceneFull` - [wiki page](DE_Enricher_Scenes#full-scene)
+  - `@SceneInline` - [wiki page](DE_Enricher_Scenes#inline-scene)
+- [RollTable](DE_Enricher_RollTable)
+  - `@RollTableMenu` - [wiki page](DE_Enricher_RollTable#rolltable-menu)
+  - `@RollTableFull` - [wiki page](DE_Enricher_RollTable#full-rolltable)
+  - `@RollTableInline` - [wiki page](DE_Enricher_RollTable#inline-rolltable)
+- [Compendium Packs](DE_Enricher_Compendium)
+  - `@CompendiumFull` - [wiki page](DE_Enricher_Compendium#full-compendium)
+  - `@CompendiumInline` - [wiki page](DE_Enricher_Compendium#inline-compendium)
+- [Playlists](D_Enricher_Playlist)
+  - `@PlaylistMenu` - [wiki page](DE_Enricher_Playlist#playlist-menu)
+  - `@PlaylistInline` - [wiki page](DE_Enricher_Playlist#inline-playlist)
+- [Chat](DE_Enricher_Chat)
+  - `@ChatPost` - [wiki page](DE_Enricher_Chat#post-chat)
+  - `@ChatWhisper` - [wiki page](DE_Enricher_Chat#whisper)

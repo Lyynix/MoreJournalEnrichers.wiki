@@ -7,6 +7,8 @@ If there are multiple packs that have the same name (this can happen since the n
 
 This ID can be found in the same tab of the right sidebar. Each pack has its module/system ID written in the lower left of the element.
 
+![LMJE-CompendiumPacksExplanation](https://github.com/Lyynix/MoreJournalEnrichers/assets/12870445/e8b72885-1f3c-42d4-898c-89aa211856b5)
+
 As an example, if you want to reference the Monster pack from the dnd5e system, you would have to write `@CompendiumInline[Monsters (SRD)]` to reference it. If there are multiple packs called "Monsters (SRD)" in your world, the enricher would need the addition of the system id: `@CompendiumInline[Monsters (SRD)](dnd5e)`
 
 ## Inline Compendium

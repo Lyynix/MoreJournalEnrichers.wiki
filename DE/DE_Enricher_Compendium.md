@@ -6,6 +6,8 @@ Wenn es mehrere Kompendien mit demselben Namen gibt, muss zusätzlich die Modul-
 
 Diese ID kann im selben Tab auf der rechten Seite gefunden werden. Bei den Elementen, bei denen mittig der Name steht, steht links unten auch die Modul-/System-ID.
 
+![LMJE-CompendiumPacksExplanation](https://github.com/Lyynix/MoreJournalEnrichers/assets/12870445/6db40db6-af50-46c1-9e71-76628d5b8427)
+
 Beispiel: Wenn du das Monster Kompendium aus dem dnd5e System verlinken willst, würdest du `@CompendiumInline[Monsters (SRD)]` schreiben. Gäbe es noch ein anderes Kompendium mit dem Namen "Monsters(SRD)" in deiner Welt müsstest du zusätzlich noch die System-ID angeben: `@CompendiumInline[Monsters (SRD)](dnd5e)`
 
 ## Inline Compendium

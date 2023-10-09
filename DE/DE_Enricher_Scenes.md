@@ -38,7 +38,7 @@ Wenn du einen `{alias}` an den Enricher anhängst, wird der Name in der Verlinku
 ``@SceneFull[sceneID]{alias}``
 
 ### Verwendung
-Der `@SceneFull` Journal Enricher fügt eine Referenz in dem Journal ein. Die Referenz hat alle Funktionen des `@SceneInline` Enrichers, und listet zusätzlich alle möglichen Ergebnisse, deren Würfel-Range und die Formel der Würfeltabelle auf.
+Der `@SceneFull` Journal Enricher fügt eine Referenz in dem Journal ein. Die Referenz hat alle Funktionen des `@SceneInline` Enrichers, und zeigt zusätzlich den Hintergrund der Szene an.
 
 Wenn du einen `{alias}` an den Enricher anhängst, wird der Name in der Verlinkung durch das Alias ersetzt.
 

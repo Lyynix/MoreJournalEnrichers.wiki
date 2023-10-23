@@ -17,6 +17,9 @@ Beispiel: Wenn du das Monster Kompendium aus dem dnd5e System verlinken willst, 
 ``@CompendiumInline[compendiumID](modulID)``\
 ``@CompendiumInline[compendiumID](modulID){alias}``
 
+### Bild
+![image](https://github.com/Lyynix/MoreJournalEnrichers/assets/12870445/03c60197-a7ac-43aa-8076-fc27c2533abe)
+
 ### Verwendung
 Der `@CompendiumInline` Journal Enricher fügt eine Inline-Verlinkung zu einem Journal ein
 
@@ -30,6 +33,9 @@ Wenn du einen `{alias}` an den Enricher anhängst, wird der Name in der Verlinku
 ``@CompendiumFull[compendiumID]{alias}``
 ``@CompendiumFull[compendiumID](modulID)``\
 ``@CompendiumFull[compendiumID](modulID){alias}``
+
+### Bild
+![image](https://github.com/Lyynix/MoreJournalEnrichers/assets/12870445/3f517e5d-86fd-499c-9e10-0bb0ffd32757)
 
 ### Verwendung
 Der `@CompendiumFull` Journal Enricher fügt eine Referenz in dem Journal ein. Die Referenz hat alle Funktionen des `@CompendiumInline` Enrichers, und listet zusätzlich alle Einträge des Kompendiums auf. Die Einträge sind außerdem für einfachen Zugang mit den Dokumenten verlinkt.

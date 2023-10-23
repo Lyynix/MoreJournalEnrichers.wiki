@@ -18,6 +18,9 @@ As an example, if you want to reference the Monster pack from the dnd5e system, 
 ``@CompendiumInline[compendiumID](moduleID)``\
 ``@CompendiumInline[compendiumID](moduleID){alias}``
 
+### Image
+![image](https://github.com/Lyynix/MoreJournalEnrichers/assets/12870445/03c60197-a7ac-43aa-8076-fc27c2533abe)
+
 ### Usage
 You can use the `@CompendiumInline` enricher to insert an inline reference into your journal. 
 
@@ -31,6 +34,9 @@ If you add `{alias}` with an alternative name for your scene, that name will ove
 ``@CompendiumFull[compendiumID]{alias}``
 ``@CompendiumFull[compendiumID](moduleID)``\
 ``@CompendiumFull[compendiumID](moduleID){alias}``
+
+### Bild
+![image](https://github.com/Lyynix/MoreJournalEnrichers/assets/12870445/3f517e5d-86fd-499c-9e10-0bb0ffd32757)
 
 ### Usage
 You can use the `@CompendiumFull` enricher to insert a reference to a compendium pack. This reference will have all the functionality as the `@CompendiumInline` enricher and additionally lists all the items inside of the compendium. These items will also be linked for easy access.

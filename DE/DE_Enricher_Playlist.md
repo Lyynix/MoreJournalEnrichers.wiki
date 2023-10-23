@@ -4,6 +4,9 @@
 `@PlaylistMenu[playlistID1; playlistID2; ...]`
 `@PlaylistMenu[playlistID1; playlistID2; ...]{alias}`
 
+### Bild
+![image](https://github.com/Lyynix/MoreJournalEnrichers/assets/12870445/6a4e706f-d881-4b93-850d-dd02ff3617c0)
+
 ### Verwendung
 Der `@PlaylistMenu` Journal Enricher fügt eine Liste an RollTable Einträgen in das Journal ein. Es werden Buttons zum Würfeln und Bearbeiten der Würfeltabellen eingefügt.
 
@@ -25,6 +28,9 @@ Dieser Text würde allerdings **nicht** umgewandelt werden:
 ### Enricher
 `@PlaylistInline[playlistID]`\
 `@PlaylistInline[playlistID]{alias}`
+
+### Bild
+![image](https://github.com/Lyynix/MoreJournalEnrichers/assets/12870445/63eeced1-5cad-4dd7-a1ed-ae934d423430)
 
 ### Verwendung
 Der `@PlaylistInline` Journal Enricher fügt eine Inline-Verlinkung zu einem Journal ein

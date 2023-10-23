@@ -5,9 +5,9 @@
 ``@SceneMenu[sceneID1; sceneID2; ...]{label}``
 
 ### Verwendung
-Der `@SceneMenu` Journal Enricher fügt eine Liste an RollTable Einträgen in das Journal ein. Es werden Buttons zum Würfeln und Bearbeiten der Würfeltabellen eingefügt.
+Der `@SceneMenu` Journal Enricher fügt eine Liste an Szenen in das Journal ein. Es werden Buttons zum Anzeigen, Aktivieren, Bearbeiten und zum Anzeigen in der Navigationsleiste eingefügt.
 
-Es können unbegrenzt viele Würfeltabellen eingefügt werden. Erstmal muss der Befehl aber ohne Zeilenumbrüche geschrieben werden, weil Foundry einen mehrzeiligen Befehl nicht als validen Input erkennt. Automatische Zeilenumbrüche funktionieren.
+Es können unbegrenzt viele Szenen eingefügt werden. Erstmal muss der Befehl aber ohne Zeilenumbrüche geschrieben werden, weil Foundry einen mehrzeiligen Befehl nicht als validen Input erkennt. Automatische Zeilenumbrüche funktionieren.
 
 Beispielsweise würde dieser Text als Enricher erkannt werden und zu einer Liste mit 3 Einträgen umgewandelt werden.
 ```

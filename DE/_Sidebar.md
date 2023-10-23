@@ -19,7 +19,7 @@
 - [Compendium Packs](DE_Enricher_Compendium)
   - `@CompendiumFull` - [wiki page](DE_Enricher_Compendium#full-compendium)
   - `@CompendiumInline` - [wiki page](DE_Enricher_Compendium#inline-compendium)
-- [Playlists](D_Enricher_Playlist)
+- [Playlists](DE_Enricher_Playlist)
   - `@PlaylistMenu` - [wiki page](DE_Enricher_Playlist#playlist-menu)
   - `@PlaylistInline` - [wiki page](DE_Enricher_Playlist#inline-playlist)
 - [Chat](DE_Enricher_Chat)

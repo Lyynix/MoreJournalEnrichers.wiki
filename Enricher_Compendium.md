@@ -35,7 +35,7 @@ If you add `{alias}` with an alternative name for your scene, that name will ove
 ``@CompendiumFull[compendiumID](moduleID)``\
 ``@CompendiumFull[compendiumID](moduleID){alias}``
 
-### Bild
+### Image
 ![image](https://github.com/Lyynix/MoreJournalEnrichers/assets/12870445/3f517e5d-86fd-499c-9e10-0bb0ffd32757)
 
 ### Usage

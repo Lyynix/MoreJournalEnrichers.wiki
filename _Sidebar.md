@@ -6,6 +6,8 @@ en | [de](DE_Home)
 
 ## Enrichers
 - [Journals](Enricher_Journal)
+  - `@Var` - [wiki page](Enricher_Journal#variable)
+  - `@Page` - [wiki page](Enricher_Journal#page)
   - `@ToC` - [wiki page](Enricher_Journal#toc)
   - `@OrderedToC` - [wiki page](Enricher_Journal#ordered-toc)
 - [Scenes](Enricher_Scenes)

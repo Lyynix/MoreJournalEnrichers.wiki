@@ -1,4 +1,33 @@
 # Journal
+## Variable
+### Enricher
+`@Var[key]`\
+`@Replace[key]`
+
+### Bild
+
+### Verwendung
+Der `@Var` Journal Enricher kann verwendet werden, um automatisch Text einzufügen.
+Dazu kann der Button im Header des Texteditors mit dem "`</>`" Icon verwendet werden, um das "Platzhalter bearbeiten" Fenster zu öffnen.
+
+Dort kann man neue Platzhalter hinzufügen, indem man ein Schlüsselwort und einen Text angibt. Wenn man im Dropdownmenü ein Schlüsselwort auswählt kann man den Platzhalter bearbeiten oder diesen löschen.
+
+Platzhalter werden im Welt-Kontext gespeichert. Das bedeutet, dass derselbe Platzhalter nicht in verschiedenen Welten verwendet werden kann, außer man erstellt ihn in jeder Welt separat.
+
+## Page
+### Enricher
+`@Page[pageID]`\
+`@Page[pageID](journalID)`
+
+### Bild
+
+### Verwendung
+Der `@Page` Journal Enricher kann verwendet werden, um den Inhalt einer Journal Seite in eine andere Seite einzufügen. Die `pageID` kann hier entweder der Name oder die ID der Seite sein, die eingefügt werden soll.
+
+Wenn ein Name verwendet wird um eine Seite einzufügen, muss sicher gestellt sein, dass in der Welt keine weitere Seite mit demselben Namen existiert.
+
+Dies kann umgangen werden, indem zusätzlich das Journal angegeben wird, aus dem die Seite stammt. Dies kann gemacht werden, indem der `(journalID)` Zusatz ergänzt wird. `journalID` ist hier der Name, die ID oder die UUID des Journals.
+
 ## ToC
 ### Enricher
 ``@ToC``\

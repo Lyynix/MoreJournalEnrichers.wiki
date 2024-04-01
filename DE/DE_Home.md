@@ -12,6 +12,10 @@ More Journal Enrichers erweitert diese Funktion um weitere Automatisierungen, we
 In diesem Wiki findest du eine komplette Liste aller Journal Enrichers, die durch das Modul hinzugefügt werden. In den dazugehörigen Wikieinträgen kannst du außerdem Erklärungen zu den Journal Enrichern finden
 
 - [Journals](DE_Enricher_Journal)
+  - `@Var` - [wiki page](DE_Enricher_Journal#variable) - Definiere Variablen
+  - `@Page` - [wiki page](DE_Enricher_Journal#page) - Inhalt einer weiteren Seite einfügen
+  - `@Checkbox` - [wiki page](DE_Enricher_Journal#checkbox) - Funktionierende Checkbox
+  - `@IfChecked` - [wiki page](DE_Enricher_Journal#ifchecked) - Bedingter Inhalt
   - `@ToC` - [wiki page](DE_Enricher_Journal#toc) - Inhaltsverzeichnis
   - `@OrderedToC` - [wiki page](DE_Enricher_Journal#ordered-toc) - Nummeriertes Inhaltsverzeichnis
 - [Scenes](DE_Enricher_Scenes)

@@ -8,6 +8,8 @@
 - [Journals](DE_Enricher_Journal)
   - `@Var` - [wiki page](DE_Enricher_Journal#variable)
   - `@Page` - [wiki page](DE_Enricher_Journal#page)
+  - `@Checkbox` - [wiki page](DE_Enricher_Journal#checkbox)
+  - `@IfChecked` - [wiki page](DE_Enricher_Journal#ifchecked)
   - `@ToC` - [wiki page](DE_Enricher_Journal#toc)
   - `@OrderedToC` - [wiki page](DE_Enricher_Journal#ordered-toc)
 - [Scenes](DE_Enricher_Scenes)

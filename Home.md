@@ -12,6 +12,10 @@ More Journal Enrichers adds a bunch of further automations, which you can use wh
 In this wiki you can find a complete list of all Journal Enrichers that got added by the module. In the corresponding wiki page you can also find explanations on how to use the Journal Enricher and what its possible limits are.
 
 - [Journals](Enricher_Journal)
+  - `@Var` - [wiki page](Enricher_Journal#variable) - Define Variables
+  - `@Page` - [wiki page](Enricher_Journal#page) - Insert content of another page
+  - `@Checkbox` - [wiki page](Enricher_Journal#checkbox) - Working Checkbox
+  - `@IfChecked` - [wiki page](Enricher_Journal#ifchecked) - Conditional Content
   - `@ToC` - [wiki page](Enricher_Journal#toc) - Table of contents
   - `@OrderedToC` - [wiki page](Enricher_Journal#ordered-toc) - Numbered table of contents
 - [Scenes](Enricher_Scenes)

@@ -28,6 +28,37 @@ Wenn ein Name verwendet wird um eine Seite einzufügen, muss sicher gestellt sei
 
 Dies kann umgangen werden, indem zusätzlich das Journal angegeben wird, aus dem die Seite stammt. Dies kann gemacht werden, indem der `(journalID)` Zusatz ergänzt wird. `journalID` ist hier der Name, die ID oder die UUID des Journals.
 
+## Checkbox
+### Enricher
+``@Checkbox[checkboxID]``\
+``@Checkbox[checkboxID]{Label}``\
+``@CB[checkboxID]``\
+``@CB[checkboxID]{Label}``
+
+### Image
+
+### Usage
+Der Checkbox Enricher wird verwendet, um ein Checkbox im Journal einzufügen. Die Checkbox kann ein Label haben, das optional in geschweiften Klammern `{}` am Ende des Enrichers angefügt wird.
+
+Die `checkboxID` kann eine Kombination aus Buchstaben und Zahlen sein, aber darf keine Leerzeichen enthalten. Die `checkboxD` wird verwendet, um den Wert zu speichern und um verschiedene Checkboxen zu verbinden. Außerdem kann der Wert der Checkbox mit dem [@IfChecked Enricher](#IfChecked) abgerufen werden.
+
+Wenn Checkboxen durch ihre `checkboxID` verbunden sind, haben sie denselben Wert gespeichert. Sie sind entweder beide aktiv oder beide leer.\
+Falls zwei verbundene Checkboxen verschiedene Werte enthalten, ist das ein Fehler. Bitte melde den Fehler und erkläre wie du zu diesem Zustand gelangt bist. Der Fehler sollte behoben werden, indem das Journal erneut geöffnet wird.
+
+## IfChecked
+### Enricher
+``@IfChecked[checkboxID]{Text, der eingefügt wird}``
+
+### Image
+
+### Usage
+Dieser Enricher kann verwendet werden, um den Wert abzurufen, der hinter einer checkboxID des `@Checkbox` Enrichers gespeichert ist. Wenn die Checkbox aktiv ist, wird der Text zwischen den geschweiften Klammern `{}` im Journal erscheinen. Wenn die Checkbox nicht aktiv ist, ist der Text nicht sichtbar.
+
+Wenn die beiden Enricher in derselben Journalseite verwendet werden, wird der Text erscheinen/verschwinden, sobald die Checkbox aktiviert/deaktiviert wird. Wenn dieser Enricher und die Checkbox auf verschiedenen Seiten verwendet werden, wird der Text erst erscheinen/verschwinden, wenn die Seite erneut geöffnet wird.
+
+Beachte, dass mehrere Enricher aus diesem Modul miteinander verkettet werden können. Das bedeutet, dass die Enricher so verwendet werden können: `@IfChecked[id]{@Var[Author]}` Bei aktivierter Checkbox ist das Resultat dann "Lyynix".
+Note that you can chain multiple Enrichers from this module. This means, that if you write something like this: `@IfChecked[id]{@Var[Author]}` the resulting text will be "Lyynix", if the checkbox is checked. 
+
 ## ToC
 ### Enricher
 ``@ToC``\

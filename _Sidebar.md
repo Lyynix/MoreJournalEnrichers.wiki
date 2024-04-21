@@ -29,3 +29,5 @@ en | [de](DE_Home)
 - [Chat](Enricher_Chat)
   - `@ChatPost` - [wiki page](Enricher_Chat#post-chat)
   - `@ChatWhisper` - [wiki page](Enricher_Chat#whisper)
+- Module Integrations
+  - `@Polyglot` - [wiki page](Enricher_Polyglot)

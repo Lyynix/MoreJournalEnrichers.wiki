@@ -35,4 +35,6 @@ In diesem Wiki findest du eine komplette Liste aller Journal Enrichers, die durc
 - [Chat](DE_Enricher_Chat)
   - `@ChatPost` - [wiki page](DE_Enricher_Chat#post-chat) - Text zum posten im Chat
   - `@ChatWhisper` - [wiki page](DE_Enricher_Chat#whisper) - Text zum flüstern im Chat
+- Moduleintegrationen
+  - `@Polyglot` - [wiki page](DE_Enricher_Polyglot) - Ermöglicht das einfügen von Sprachenabhängigem Text
 

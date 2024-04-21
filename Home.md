@@ -35,4 +35,6 @@ In this wiki you can find a complete list of all Journal Enrichers that got adde
 - [Chat](Enricher_Chat)
   - `@ChatPost` - [wiki page](Enricher_Chat#post-chat) - Text that can be postet in Chat
   - `@ChatWhisper` - [wiki page](Enricher_Chat#whisper) - Text that can be whispered to a player
+- Module Integrations
+  - `@Polyglot` - [wiki page](Enricher_Polyglot) - Inserts language dependend text
 
